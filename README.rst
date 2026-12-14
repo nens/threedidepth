@@ -61,21 +61,3 @@ For development, clone the repository and use a docker compose setup::
     $ docker compose up --no-start
     $ docker compose start
     $ docker compose exec lib bash
-
-Create a virtualenv::
-
-    # note that Dockerfile prepends .venv/bin to $PATH
-    (docker)$ python3 -m venv .venv --system-site-packages
-
-Install dependencies & package and run tests::
-
-    (docker)$ pip install -r requirements.txt
-    (docker)$ pip install -e .[test]
-    (docker)$ pytest
-
-Update packages::
-    
-    (docker)$ rm -rf .venv
-    (docker)$ python3 -m venv .venv --system-site-packages
-    (docker)$ pip install -e .
-    (docker)$ pip freeze | grep -v threedidepth > requirements.txt
