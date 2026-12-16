@@ -1,0 +1,7 @@
+-c wheel.txt
+GDAL[numpy]
+h5netcdf
+h5py
+numpy
+scipy
+threedigrid
